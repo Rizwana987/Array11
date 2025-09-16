@@ -10,4 +10,22 @@ public class Array1 {
 		}
 		return max;
 	}
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
 }
